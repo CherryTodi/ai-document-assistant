@@ -6,7 +6,7 @@
 
 Upload PDFs, Word docs, PowerPoints, text files, or images and instantly get AI-generated summaries, structured notes, plain-English explanations, and a RAG-powered chat assistant that answers questions grounded strictly in your own content.
 
-[Live Demo](https://documind-ai-brown.vercel.app) · [Report a Bug](https://github.com/AyushBaware/ai-document-assistant/issues) · [Request a Feature](https://github.com/AyushBaware/ai-document-assistant/issues)
+[Live Demo](https://documind-ai-brown.vercel.app) 
 
 ![DocuMind AI landing page](docs/screenshots/hero.png)
 
@@ -340,25 +340,3 @@ A few non-obvious choices, documented for anyone reading the codebase:
 
 ---
 
-## Contributing
-
-This is currently a solo learning project, but issues, suggestions, and pull requests are welcome. If you spot a bug or have an idea, please open an issue first to discuss what you'd like to change.
-
-1. Fork the repo
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes
-4. Open a pull request
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE) — free to use, modify, and learn from.
-
----
-
-<div align="center">
-
-Built by [Ayush Baware](https://github.com/AyushBaware) as a hands-on project to learn production-grade RAG architecture, from an MCA student's perspective.
-
-</div>
